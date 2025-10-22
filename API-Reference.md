@@ -1,4 +1,4 @@
-## 6️⃣ API_Reference.md
+## API_Reference.md
 ### Authentication
 | Endpoint | Method | Description |
 |-----------|---------|-------------|
