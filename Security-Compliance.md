@@ -1,0 +1,11 @@
+## 5️⃣ Security_Compliance.md
+- HTTP-only cookies for session tokens  
+- Passwords hashed using `bcryptjs`  
+- Input validation via `Zod`  
+- GDPR-ready pages:
+  - Mentions légales
+  - Politique de confidentialité (RGPD)
+  - Politique de remboursement
+  - Conditions de livraison
+- OWASP principles followed for API endpoints
+- Next.js API routes isolated and type-safe
