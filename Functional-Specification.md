@@ -1,4 +1,4 @@
-## 3️⃣ Functional_Specification.md
+## Functional_Specification.md
 
 
 ### User Journeys
