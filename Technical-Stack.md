@@ -1,4 +1,4 @@
-## 4️⃣ Technical_Stack.md
+## Technical_Stack.md
 | Category | Tools / Technologies | Description |
 |-----------|----------------------|--------------|
 | **Frontend Framework** | **Next.js 14 (App Router)** | React-based fullstack framework with server components |
