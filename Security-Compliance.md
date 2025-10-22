@@ -1,4 +1,4 @@
-## 5️⃣ Security_Compliance.md
+## Security_Compliance.md
 - HTTP-only cookies for session tokens  
 - Passwords hashed using `bcryptjs`  
 - Input validation via `Zod`  
