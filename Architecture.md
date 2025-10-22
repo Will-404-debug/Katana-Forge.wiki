@@ -1,4 +1,4 @@
-## 2️⃣ Architecture.md
+## Architecture.md
 
 
 ### 📂 Layered Architecture
