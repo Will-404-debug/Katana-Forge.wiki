@@ -1,7 +1,7 @@
 # 🏯 Katana Forge Wiki
 
 
-## 1️⃣ Home.md
+## Home.md
 
 
 ### 🎯 Project Goal
